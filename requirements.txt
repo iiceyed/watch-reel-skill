@@ -1,0 +1,4 @@
+# Versions that worked in the test session (Dec 2026). ffmpeg is a system tool, not a pip package.
+yt-dlp[curl-cffi]==2026.12.6
+faster-whisper==1.2.1
+numpy
